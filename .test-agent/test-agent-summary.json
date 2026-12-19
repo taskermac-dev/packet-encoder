@@ -1,6 +1,6 @@
 {
   "repo": "packet-encoder",
-  "branch": "main",
+  "branch": "master",
   "coverage_pct": 93.8,
   "lines_to_cover": 32,
   "uncovered_lines": 2,
